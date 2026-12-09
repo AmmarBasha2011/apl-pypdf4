@@ -1,20 +1,20 @@
 {
-  "name": "pypdf4",
-  "package": "PyPDF4",
-  "version": "1.0.0",
-  "title": "مكتبة pypdf4 — مكتبة PyPDF4 للغة APL للغة APL",
-  "description": "مكتبة PyPDF4 للغة APL. كلمات عربية للغة APL تلف حزمة PyPDF4.",
-  "entry": "pypdf4_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "PyPDF4"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pypdf4"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pypdf4"
+ "name": "pypdf4",
+ "package": "PyPDF4",
+ "version": "1.0.0",
+ "title": "مكتبة pypdf4 للغة APL",
+ "description": "مكتبة PyPDF4 للغة APL. كلمات عربية للغة APL تلف حزمة PyPDF4.",
+ "entry": "pypdf4_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "PyPDF4"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pypdf4"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pypdf4"
 }
